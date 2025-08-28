@@ -1,0 +1,10 @@
+import random
+
+choices = ['apple', 'banana', 'orange', 'grape', 'watermelon']
+fruits = []
+
+for _ in range(15):
+    fruit = random.choice(choices)
+    fruits.append(fruit)
+
+print(fruits)
